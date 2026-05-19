@@ -1,0 +1,19 @@
+# Папки сборки
+bin/
+obj/
+
+# Результаты тестов и покрытия
+TestResults/
+coverage_report/
+*.cobertura.xml
+
+# Файлы Visual Studio и VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Исполняемые файлы (если случайно попали)
+*.exe
+*.dll
+*.pdb
